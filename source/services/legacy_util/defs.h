@@ -16,8 +16,8 @@
  * limitations under the License.
  */
 
-#ifndef TESTS_UTIL_DEFS_H_
-#define TESTS_UTIL_DEFS_H_
+#ifndef SOURCE_SERVICES_LEGACY_UTIL_DEFS_H_
+#define SOURCE_SERVICES_LEGACY_UTIL_DEFS_H_
 
 #include <cstdint>
 #include <string>
@@ -107,4 +107,4 @@ const uint32_t RAW_2022_6_STREAM_HEADER_SIZE = RTP_2022_6_STREAM_MIN_HEADER_SIZE
 #define round_up(num, round) \
     ((((num) + (round) - 1) / (round)) * (round))
 
-#endif /* TESTS_UTIL_DEFS_H_ */
+#endif /* SOURCE_SERVICES_LEGACY_UTIL_DEFS_H_ */
